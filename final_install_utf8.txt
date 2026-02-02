@@ -1,0 +1,61 @@
+Collecting ultralytics==8.2.103 (from -r requirements.txt (line 1))
+  Using cached ultralytics-8.2.103-py3-none-any.whl.metadata (39 kB)
+Collecting opencv-python>=4.9.0 (from -r requirements.txt (line 2))
+  Using cached opencv_python-4.12.0.88-cp37-abi3-win_amd64.whl.metadata (19 kB)
+Requirement already satisfied: numpy>=1.24.0 in d:\7th_sem_ai_ml\internship\final_project\ai-for-smart-traffic-signal-control-using-c-v\venv\lib\site-packages (from -r requirements.txt (line 3)) (2.4.0)
+Collecting pandas>=2.0.0 (from -r requirements.txt (line 4))
+  Using cached pandas-2.3.3-cp313-cp313-win_amd64.whl.metadata (19 kB)
+Collecting matplotlib>=3.7.0 (from -r requirements.txt (line 5))
+  Using cached matplotlib-3.10.8-cp313-cp313-win_amd64.whl.metadata (52 kB)
+Collecting streamlit (from -r requirements.txt (line 6))
+  Using cached streamlit-1.52.2-py3-none-any.whl.metadata (9.8 kB)
+INFO: pip is looking at multiple versions of ultralytics to determine which version is compatible with other requirements. This could take a while.
+venv\Scripts\python.e
+xe : ERROR: Cannot 
+install -r 
+requirements.txt 
+(line 1) and 
+numpy>=1.24.0 
+because these 
+package versions 
+have conflicting 
+dependencies.
+At line:1 char:1
++ venv\Scripts\python
+.exe -m pip install 
+-r requirements.txt 
+--only-bin ...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (ERROR:    
+ Cannot i...g dep    
+endencies.:Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+
+The conflict is caused by:
+    The user requested numpy>=1.24.0
+    ultralytics 8.2.103 depends on numpy<2.0.0 and >=1.23.0
+
+Additionally, some packages in these conflicts have no matching distributions available for your environment:
+    numpy
+
+To fix this you could try to:
+1. loosen the range of package versions you've specified
+2. remove package versions to allow pip to attempt to solve the dependency conflict
+
+ERROR: ResolutionImpo
+ssible: for help 
+visit https://pip.pyp
+a.io/en/latest/topics
+/dependency-resolutio
+n/#dealing-with-depen
+dency-conflicts

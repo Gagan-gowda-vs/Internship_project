@@ -1,0 +1,179 @@
+Collecting ultralytics==8.2.103 (from -r requirements.txt (line 1))
+  Using cached ultralytics-8.2.103-py3-none-any.whl.metadata (39 kB)
+Collecting opencv-python>=4.9.0 (from -r requirements.txt (line 2))
+  Using cached opencv_python-4.12.0.88-cp37-abi3-win_amd64.whl.metadata (19 kB)
+Collecting numpy>=1.24.0 (from -r requirements.txt (line 3))
+  Using cached numpy-2.4.0-cp313-cp313-win_amd64.whl.metadata (6.6 kB)
+Collecting pandas>=2.0.0 (from -r requirements.txt (line 4))
+  Using cached pandas-2.3.3-cp313-cp313-win_amd64.whl.metadata (19 kB)
+Collecting matplotlib>=3.7.0 (from -r requirements.txt (line 5))
+  Using cached matplotlib-3.10.8-cp313-cp313-win_amd64.whl.metadata (52 kB)
+Collecting streamlit (from -r requirements.txt (line 6))
+  Using cached streamlit-1.52.2-py3-none-any.whl.metadata (9.8 kB)
+Collecting numpy>=1.24.0 (from -r requirements.txt (line 3))
+  Using cached numpy-1.26.4.tar.gz (15.8 MB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'error'
+venv\Scripts\python.e
+xe :   error: subproc
+ess-exited-with-error
+At line:1 char:1
++ venv\Scripts\python
+.exe -m pip install 
+-r requirements.txt 
+> install_ ...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (  error   
+ : subprocess-exi    
+ted-with-error:S    
+tring) [], Remot    
+eException
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+  
+  Preparing metadata 
+(pyproject.toml) did 
+not run successfully.
+  exit code: 1
+  
+  [19 lines of 
+output]
+  + D:\7th_sem_AI_ML\
+Internship\Final_proj
+ect\AI-FOR-SMART-TRAF
+FIC-SIGNAL-CONTROL-US
+ING-C-V\venv\Scripts\
+python.exe C:\Users\9
+1874\AppData\Local\Te
+mp\pip-install-326eee
+5j\numpy_d5ea1d834cf6
+46d895c43a76e1e0a2b8\
+vendored-meson\meson\
+meson.py setup C:\Use
+rs\91874\AppData\Loca
+l\Temp\pip-install-32
+6eee5j\numpy_d5ea1d83
+4cf646d895c43a76e1e0a
+2b8 C:\Users\91874\Ap
+pData\Local\Temp\pip-
+install-326eee5j\nump
+y_d5ea1d834cf646d895c
+43a76e1e0a2b8\.mesonp
+y-tglptqbg 
+-Dbuildtype=release -
+Db_ndebug=if-release 
+-Db_vscrt=md --native
+-file=C:\Users\91874\
+AppData\Local\Temp\pi
+p-install-326eee5j\nu
+mpy_d5ea1d834cf646d89
+5c43a76e1e0a2b8\.meso
+npy-tglptqbg\meson-py
+thon-native-file.ini
+  The Meson build 
+system
+  Version: 1.2.99
+  Source dir: C:\User
+s\91874\AppData\Local
+\Temp\pip-install-326
+eee5j\numpy_d5ea1d834
+cf646d895c43a76e1e0a2
+b8
+  Build dir: C:\Users
+\91874\AppData\Local\
+Temp\pip-install-326e
+ee5j\numpy_d5ea1d834c
+f646d895c43a76e1e0a2b
+8\.mesonpy-tglptqbg
+  Build type: native 
+build
+  Project name: NumPy
+  Project version: 
+1.26.4
+  C compiler for the 
+host machine: gcc 
+(gcc 6.3.0 "gcc 
+(MinGW.org 
+GCC-6.3.0-1) 6.3.0")
+  C linker for the 
+host machine: gcc 
+ld.bfd 2.28
+  C++ compiler for 
+the host machine: 
+c++ (gcc 6.3.0 "c++ 
+(MinGW.org 
+GCC-6.3.0-1) 6.3.0")
+  C++ linker for the 
+host machine: c++ 
+ld.bfd 2.28
+  Cython compiler 
+for the host 
+machine: cython 
+(cython 3.0.12)
+  Host machine cpu 
+family: x86
+  Host machine cpu: 
+x86
+  
+  
+..\meson.build:28:4: 
+ERROR: Problem 
+encountered: NumPy 
+requires GCC >= 8.4
+  
+  A full log can be 
+found at C:\Users\918
+74\AppData\Local\Temp
+\pip-install-326eee5j
+\numpy_d5ea1d834cf646
+d895c43a76e1e0a2b8\.m
+esonpy-tglptqbg\meson
+-logs\meson-log.txt
+  [end of output]
+  
+  note: This error 
+originates from a 
+subprocess, and is 
+likely not a problem 
+with pip.
+
+[notice] A new 
+release of pip is 
+available: 25.0.1 -> 
+25.3
+[notice] To update, 
+run: D:\7th_sem_AI_ML
+\Internship\Final_pro
+ject\AI-FOR-SMART-TRA
+FFIC-SIGNAL-CONTROL-U
+SING-C-V\venv\Scripts
+\python.exe -m pip 
+install --upgrade pip
+error: metadata-gener
+ation-failed
+
+Encountered error 
+while generating 
+package metadata.
+
+See above for output.
+
+note: This is an 
+issue with the 
+package mentioned 
+above, not pip.
+hint: See above for 
+details.
